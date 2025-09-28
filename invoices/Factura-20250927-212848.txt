@@ -1,0 +1,5 @@
+==== FACTURA ====
+- Té verde x2 @ 2.25 = 4.50
+Subtotal: 4.50
+Impuesto (13%): 0.59
+TOTAL: 5.09

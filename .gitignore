@@ -1,0 +1,13 @@
+# IntelliJ / Gradle
+/.gradle/
+/build/
+*.iml
+/.idea/
+
+# Salidas de tu app (opcional ignorarlas)
+logs/
+
+# Otros comunes
+/out/
+.DS_Store
+Thumbs.db
